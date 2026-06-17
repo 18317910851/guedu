@@ -1,6 +1,6 @@
 /*!  build: Vue Shop Vite 
      copyright: https://vuejs-core.cn/shop-vite   
-     time: 2026-06-17 17:28:34 
+     time: 2026-06-17 17:34:46 
  */
 /*! *****************************************************************************
 Copyright (c) Microsoft Corporation.
