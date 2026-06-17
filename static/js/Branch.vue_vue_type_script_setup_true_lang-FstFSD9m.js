@@ -1,0 +1,5 @@
+/*!  build: Vue Shop Vite 
+     copyright: https://vuejs-core.cn/shop-vite   
+     time: 2026-06-16 10:07:59 
+ */
+import{_ as e}from"./index-SaDFxas2.js";import a from"./index-CJqMwsCn.js";import{a as o,s}from"./main-DDRRa3Tl.js";import{d as t,h as r,w as i,R as n,S as m,o as l,T as u,Z as d,u as p,a7 as c}from"./vsv-element-plus-DHvaY0C6.js";const v=t({__name:"Branch",setup(t){const v=o(),{theme:f}=s(v),h=r({tooltip:{trigger:"item"},series:[{name:"访问来源",type:"pie",radius:["40%","80%"],itemStyle:{borderRadius:10,borderColor:"#fff",borderWidth:2},data:[{value:1048,name:"搜索引擎"},{value:735,name:"直接访问"},{value:580,name:"邮件营销"},{value:484,name:"联盟广告"},{value:300,name:"视频广告"}]}]});return i(f.value,(()=>{h.color=[f.value.color]}),{immediate:!0}),(o,s)=>{const t=n("vab-icon"),r=a,i=e;return l(),m(i,{"body-style":{height:"210px"},skeleton:""},{header:u((()=>[d(t,{icon:"donut-chart-fill"}),s[0]||(s[0]=c(" 分布 "))])),default:u((()=>[d(r,{option:p(h)},null,8,["option"])])),_:1})}}});export{v as _};

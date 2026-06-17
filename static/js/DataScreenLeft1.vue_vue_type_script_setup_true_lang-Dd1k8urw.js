@@ -1,0 +1,5 @@
+/*!  build: Vue Shop Vite 
+     copyright: https://vuejs-core.cn/shop-vite   
+     time: 2026-06-16 10:07:59 
+ */
+import e from"./index-CJqMwsCn.js";import{d as o,h as s,aX as t,S as a,o as r,u as i}from"./vsv-element-plus-DHvaY0C6.js";import{L as n}from"./vsv-echarts-DME8ot1y.js";const l=o({name:"DataScreenLeft1",__name:"DataScreenLeft1",setup(o){const l=s({grid:{left:"0",right:"0",bottom:"0",top:"10px",containLabel:!0},tooltip:{trigger:"axis"},xAxis:{show:!1,type:"value",axisLabel:{color:"#eee"},boundaryGap:!1,splitLine:{show:!1}},yAxis:[{type:"category",inverse:!0,data:["访客数量","订单数量","GPT模型数量","Claude模型数"],axisLine:{show:!1},axisTick:{show:!1},splitLine:{show:!1},axisLabel:{color:"#eee"}}],series:{name:"",type:"bar",zlevel:1,itemStyle:{borderRadius:10,color:new n(0,0,1,0,[{offset:0,color:"rgb(57,89,255,1)"},{offset:1,color:"rgb(46,200,207,1)"}])},barWidth:15,data:[t(100,2e3),t(100,2e3),t(100,2e3),t(100,2e3)],label:{show:!0,position:"inside",color:"#fff"}}});return setInterval((()=>{l.series.data=[t(100,2e3),t(100,2e3),t(100,2e3),t(100,2e3)]}),5e3),(o,s)=>{const t=e;return r(),a(t,{option:i(l)},null,8,["option"])}}});export{l as _};

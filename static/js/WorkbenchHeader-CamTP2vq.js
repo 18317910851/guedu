@@ -1,0 +1,5 @@
+/*!  build: Vue Shop Vite 
+     copyright: https://vuejs-core.cn/shop-vite   
+     time: 2026-06-17 15:54:23 
+ */
+import{R as l,o as i,S as m,T as e,Y as o,b0 as p,a as t,b2 as d}from"./vsv-element-plus-D8SAVkL6.js";import{_ as f}from"./index.vue_vue_type_script_setup_true_lang-CyMrDbdH.js";import{_ as u}from"./index.vue_vue_type_script_setup_true_lang-CJtyZTZf.js";import{_ as b}from"./main-tKTVpcOT.js";import"./package-ySNO4ekw.js";import"./vsv-icon-DVe-MYOk.js";import"./vsv-nprogress-FHoTBcj7.js";import"sortablejs";import"@opentiny/vue";const v={},h={class:"data-screen-header"},k={class:"data-go-home"};function x(w,n){const a=l("vab-icon"),s=u,_=f,c=p,r=d;return i(),m(r,null,{default:e(()=>[o(c,{span:24},{default:e(()=>[t("div",h,[o(s,{target:"_blank",to:"/index"},{default:e(()=>[t("div",k,[o(a,{icon:"home-2-line"})])]),_:1}),n[0]||(n[0]=t("span",null,"顾学管理系统 工作台",-1)),o(_,{class:"data-fullscreen"})])]),_:1})]),_:1})}const I=b(v,[["render",x],["__scopeId","data-v-6e8b14fc"]]);export{I as default};

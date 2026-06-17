@@ -1,0 +1,5 @@
+/*!  build: Vue Shop Vite 
+     copyright: https://vuejs-core.cn/shop-vite   
+     time: 2026-06-16 10:07:59 
+ */
+import{d as s,b as t,e as a,Z as e,R as i,Y as n,T as o,a8 as r,a7 as l,o as c}from"./vsv-element-plus-DHvaY0C6.js";const d={class:"error-container"},u={class:"error-content"},p={class:"pic-error"},v={class:"bullshit"},f={class:"bullshit-oops"},b={class:"bullshit-headline"},g={class:"bullshit-info"},m=s({name:"ErrorContainer",__name:"ErrorContainer",props:{oops:{type:String,default:""},headline:{type:String,default:""},info:{type:String,default:""},btn:{type:String,default:""},icon:{type:String,default:""}},setup:s=>(m,h)=>{const y=i("vab-icon"),S=r,_=i("router-link");return c(),t("div",d,[a("div",u,[a("div",p,[e(y,{class:"error-svg",icon:s.icon,"is-custom-svg":""},null,8,["icon"])]),a("div",v,[a("div",f,n(s.oops),1),a("div",b,n(s.headline),1),a("div",g,n(s.info),1),e(_,{custom:"",to:"/"},{default:o((({navigate:t})=>[e(S,{type:"primary",onClick:t},{default:o((()=>[l(n(s.btn),1)])),_:2},1032,["onClick"])])),_:1})])])])}});export{m as _};
