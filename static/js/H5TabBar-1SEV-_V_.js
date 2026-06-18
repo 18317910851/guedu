@@ -1,0 +1,5 @@
+/*!  build: Vue Shop Vite 
+     copyright: https://vuejs-core.cn/shop-vite   
+     time: 2026-06-18 15:58:54 
+ */
+import{d as p,c as _,a as t,Y as o,Z as d,T as r,n as i,b as f,u as l,bD as v,a_ as h,o as b}from"./vsv-element-plus-T_oxf0MY.js";import{b as C,c as B,_ as k}from"./main-DB9wOcwW.js";import"./package-BkJUjipx.js";import"./vsv-icon-r673Rmva.js";import"./vsv-nprogress-CrUEb0Hs.js";const x={class:"bottom-nav"},T=p({__name:"H5TabBar",setup(z){const m=B(),s=C(),e=f(()=>m.path==="/h5/myCenter"?"mine":"home"),u=()=>{e.value!=="home"&&s.push("/h5")},c=()=>{e.value!=="mine"&&s.push("/h5/myCenter")};return(H,a)=>{const n=d;return b(),_("nav",x,[t("div",{class:i(["nav-item",{active:e.value==="home"}]),onClick:u},[o(n,{size:20},{default:r(()=>[o(l(v))]),_:1}),a[0]||(a[0]=t("span",null,"首页",-1))],2),t("div",{class:i(["nav-item",{active:e.value==="mine"}]),onClick:c},[o(n,{size:20},{default:r(()=>[o(l(h))]),_:1}),a[1]||(a[1]=t("span",null,"我的",-1))],2)])}}}),R=k(T,[["__scopeId","data-v-f0a4e88d"]]);export{R as default};
