@@ -1,5 +1,0 @@
-/*!  build: Vue Shop Vite 
-     copyright: https://vuejs-core.cn/shop-vite   
-     time: 2026-06-16 10:07:59 
- */
-import{d as e,aD as t,b as o,S as s,o as a,n as l,V as i,e as d,Y as r,T as n,u as p}from"./vsv-element-plus-DHvaY0C6.js";import{_ as u}from"./main-DDRRa3Tl.js";const c={key:1,class:"vab-fieldset"},b=u(e({name:"VabDivider",__name:"index",props:{...t.props,blockquote:{type:Boolean,default:!1},fieldset:{type:Boolean,default:!1},type:{type:String,default:"primary"},isBorder:{type:Boolean,default:!1},title:{type:String,default:""}},setup(e){const u=e;return(e,b)=>u.blockquote?(a(),o("blockquote",{key:0,class:l(["vab-blockquote",u.isBorder?"vab-blockquote-"+u.type+" is-border":"vab-blockquote-"+u.type])},[i(e.$slots,"default",{},void 0,!0)],2)):u.fieldset?(a(),o("fieldset",c,[d("legend",null,r(u.title),1),i(e.$slots,"default",{},void 0,!0)])):(a(),s(p(t),{key:2,"border-style":u.borderStyle,"content-position":u.contentPosition,direction:u.direction},{default:n((()=>[i(e.$slots,"default",{},void 0,!0)])),_:3},8,["border-style","content-position","direction"]))}}),[["__scopeId","data-v-c7988887"]]);export{b as _};

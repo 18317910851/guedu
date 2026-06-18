@@ -1,5 +1,5 @@
 /*!  build: Vue Shop Vite 
      copyright: https://vuejs-core.cn/shop-vite   
-     time: 2026-06-17 17:34:46 
+     time: 2026-06-18 14:43:39 
  */
 .bottom-nav[data-v-f0a4e88d]{flex-shrink:0;display:flex;align-items:flex-start;justify-content:space-around;background:#fff;border-top:1px solid #ebeef5;box-shadow:0 -4px 16px #0f172a0f;padding:6px 8px 0;padding-bottom:max(6px,env(safe-area-inset-bottom));z-index:100}.bottom-nav .nav-item[data-v-f0a4e88d]{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;padding:4px 0 2px;color:#909399;font-size:11px;cursor:pointer;transition:color .2s ease}.bottom-nav .nav-item .el-icon[data-v-f0a4e88d]{font-size:22px;transition:transform .2s ease}.bottom-nav .nav-item.active[data-v-f0a4e88d]{color:#667eea;font-weight:600}.bottom-nav .nav-item.active .el-icon[data-v-f0a4e88d]{transform:scale(1.05)}.bottom-nav .nav-item[data-v-f0a4e88d]:active{opacity:.75}

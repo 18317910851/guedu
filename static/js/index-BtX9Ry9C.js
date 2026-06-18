@@ -1,5 +1,0 @@
-/*!  build: Vue Shop Vite 
-     copyright: https://vuejs-core.cn/shop-vite   
-     time: 2026-06-16 10:07:59 
- */
-import{d as e,bm as o,R as t,S as a,o as s,u as l,aA as r,b9 as d,T as n,V as i,X as c}from"./vsv-element-plus-DHvaY0C6.js";import{_ as y}from"./main-DDRRa3Tl.js";const u=y(e({name:"VabColorfulCard",__name:"index",props:{...o.props,shadow:{type:String,default:"never"},colorFrom:{type:String,default:""},colorTo:{type:String,default:""},title:{type:String,default:""},icon:{type:String,default:""},style:{type:Object,default:()=>{}}},setup(e){const y=e;return(e,u)=>{const p=t("vab-icon");return s(),a(l(o),{"body-style":y.bodyStyle,class:"vab-colorful-card",shadow:y.shadow,style:r(y.style?y.style:{background:`linear-gradient(120deg, ${y.colorFrom} 10%, ${y.colorTo})`})},d({default:n((()=>[y.icon?(s(),a(p,{key:0,icon:y.icon},null,8,["icon"])):c("",!0),i(e.$slots,"default",{},void 0,!0)])),_:2},[e.$slots.header?{name:"header",fn:n((()=>[i(e.$slots,"header",{},void 0,!0)])),key:"0"}:void 0]),1032,["body-style","shadow","style"])}}}),[["__scopeId","data-v-b8c39306"]]);export{u as _};

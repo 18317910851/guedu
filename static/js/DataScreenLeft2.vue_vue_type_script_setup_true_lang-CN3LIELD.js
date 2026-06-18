@@ -1,5 +1,0 @@
-/*!  build: Vue Shop Vite 
-     copyright: https://vuejs-core.cn/shop-vite   
-     time: 2026-06-16 10:07:59 
- */
-import e from"./index-CJqMwsCn.js";import{d as a,h as t,aX as n,S as o,o as r,u as l}from"./vsv-element-plus-DHvaY0C6.js";const s=a({name:"DataScreenLeft2",__name:"DataScreenLeft2",setup(a){const s=t({grid:{left:"20px",right:"20px",bottom:"20px",top:"20px",containLabel:!0},tooltip:{trigger:"item"},series:{name:"人群画像",type:"pie",radius:["40%","80%"],itemStyle:{borderRadius:10,borderColor:"#01ffff",borderWidth:2,color:e=>["#385afe","#95de64","#ff7a45","#101e57","#2c3e50"][e.dataIndex]},label:{show:!0,color:"#fff"},data:[{value:n(200,500),name:"学生"},{value:n(200,500),name:"职场青年"},{value:n(200,500),name:"家庭主妇"},{value:n(200,500),name:"退休人员"},{value:n(200,500),name:"企业高管"}]}});return setInterval((()=>{s.series.data=[{value:n(200,500),name:"学生"},{value:n(200,500),name:"职场青年"},{value:n(200,500),name:"家庭主妇"},{value:n(200,500),name:"退休人员"},{value:n(200,500),name:"企业高管"}]}),5e3),(a,t)=>{const n=e;return r(),o(n,{option:l(s)},null,8,["option"])}}});export{s as _};
